@@ -7,6 +7,7 @@ import NewsPlatform from '../Widgets/NewsPlatform';
 import CoursePlatform from '../Widgets/CoursePlatform';
 import { useState } from 'react';
 import HomeworkPlatform from '../Widgets/HomeworkPlatform';
+import UserSettingPlatform from '../Widgets/UserSettingPlatform';
 
 export default function Lk() {
     const [state, SetState] = useState<Number>(1);
@@ -16,6 +17,7 @@ export default function Lk() {
             <Header isRenderMenu = {true} handlerClick={SetState}></Header>
             {state == 1 ? <NewsPlatform></NewsPlatform> : <></>}
             {state == 2 ? <CoursePlatform></CoursePlatform> : <></>}
+            {state == 3 ? <UserSettingPlatform></UserSettingPlatform> : <></>}
             {state == 4 ? <HomeworkPlatform></HomeworkPlatform> : <></>}
             <Footer></Footer>
         </div>

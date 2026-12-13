@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         hostname: "news.mail.ru",
         pathname: "/**",
       },
+      {
+        protocol:"https",
+        hostname:"media.istockphoto.com",
+        pathname:"/**"
+      },
     ],
   },
 };

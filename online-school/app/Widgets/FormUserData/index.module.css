@@ -1,0 +1,11 @@
+.main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30%;
+    height: 60%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 2px solid #E8EAF6;
+}

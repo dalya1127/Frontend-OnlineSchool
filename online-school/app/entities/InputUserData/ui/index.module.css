@@ -1,0 +1,75 @@
+.main {
+  width: 240px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  background-color: rgb(115, 108, 208);
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  padding: 0 8px 0 14px;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.main:focus-within {
+  background-color: #ffffff;
+  border-color: #594fe0;
+  box-shadow: 0 0 0 3px rgba(89, 79, 224, 0.12);
+}
+
+.inputData {
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.inputData:focus{
+  color:rgba(89, 79, 224, 0.14)
+}
+
+.inputData::placeholder {
+  color: #ffffff;
+}
+
+.isEditMode {
+  width: calc(100% - 64px);
+}
+
+.general {
+  width: 100%;
+}
+
+.buttonPlace {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+.buttons {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 8px;
+  background-color: #eceffd;
+  color: #594fe0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.buttons:hover {
+  background-color: #594fe0;
+  color: #ffffff;
+}

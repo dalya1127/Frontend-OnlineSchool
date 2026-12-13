@@ -1,3 +1,4 @@
+'use client'
 import AuthorizationForm from "./entities/AuthorizationFrom/ui";
 import CourseForm from "./entities/CourseForm/ui"
 import Lecture from "./entities/Lecture/ui";
@@ -9,6 +10,14 @@ import CourseProps from "./entities/CourseForm/model/CourseProps";
 import Footer from "./entities/Footer/ui";
 import Homework from "./entities/Homework/ui";
 import CommentProps from "./entities/comment/model/CommentProps";
+import InputUserData from "./entities/InputUserData/ui";
+import InputUserDataProps from "./entities/InputUserData/model/InputUserDataProps";
+
+const inputUserData:InputUserDataProps={
+    placeHolder: "введите имя",
+    value:"Иван",
+    updateValue: ()=>{}
+}
 
 
 const mockComments: CommentProps[] = [
@@ -44,6 +53,7 @@ const mockComments: CommentProps[] = [
 export default function Home() {
     return (
         <>
+            <InputUserData placeHolder={inputUserData.placeHolder } value={ inputUserData.value} updateValue={(v:string)=>{inputUserData.value=v}}></InputUserData>
             <AuthorizationForm></AuthorizationForm>
             <CourseForm
                 Id = {1}
