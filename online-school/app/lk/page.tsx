@@ -3,11 +3,11 @@ import Homework from '../entities/Homework/ui';
 import styles from './page.module.css';
 import Header from "../entities/Header/ui"
 import Footer from "../entities/Footer/ui"
-import NewsPlatform from '../Widgets/NewsPlatform';
-import CoursePlatform from '../Widgets/CoursePlatform';
+import NewsPlatform from '../Widgets/NewsPlatform/ui';
+import CoursePlatform from '../Widgets/CoursePlatform/ui';
 import { useState } from 'react';
-import HomeworkPlatform from '../Widgets/HomeworkPlatform';
-import UserSettingPlatform from '../Widgets/UserSettingPlatform';
+import HomeworkPlatform from '../Widgets/HomeworkPlatform/ui';
+import UserSettingPlatform from '../Widgets/UserSettingPlatform/ui';
 
 export default function Lk() {
     const [state, SetState] = useState<Number>(1);

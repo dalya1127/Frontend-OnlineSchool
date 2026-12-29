@@ -1,10 +1,10 @@
 export default interface CourseProps{
-    Id: number,
-    Name: string,
-    Description: string,
-    LincPic?: string,
-    IsPurchased: boolean,
-    Progress?: number,
-    CountLessonCompleted?: number,
-    CountLessonAll: number,
+    id: number,
+    name: string,
+    description: string,
+    lincPic?: string,
+    isPurchased: boolean,
+    progress?: number,
+    countLessonCompleted?: number,
+    countLessonAll: number,
 }

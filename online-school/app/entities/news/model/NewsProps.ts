@@ -1,7 +1,7 @@
 export default interface NewsProps {
-    Id: number,
-    Text: string,
-    LinkImage: string,
-    Date: string,
+    id: number,
+    text: string,
+    linkImage: string,
+    date: string,
     isReaded?: boolean
 };
